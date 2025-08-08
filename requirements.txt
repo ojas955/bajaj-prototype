@@ -1,0 +1,22 @@
+# FastAPI and Server
+fastapi
+uvicorn
+
+# Pydantic for data validation
+pydantic
+
+# LangChain and integrations - Using latest stable versions
+langchain
+langchain-community
+langchain-google-genai
+langchain-pinecone
+langchain-text-splitters
+
+# The current Pinecone client library
+pinecone
+
+# PDF Document Loader
+pypdf
+
+# For loading .env file locally
+python-dotenv
